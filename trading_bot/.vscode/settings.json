@@ -1,0 +1,6 @@
+{
+    "python.defaultInterpreterPath": "C:\\Program Files\\PostgreSQL\\17\\pgAdmin 4\\python\\python.exe",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}"
+    ]
+}
